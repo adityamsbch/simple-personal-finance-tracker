@@ -1,6 +1,8 @@
 tanggal,jenis,kategori,keterangan,nominal
-2026-12-10,pengeluaran,makan,lauk,6000
-2026-12-12,pengeluaran,jajan,kopken,20000
-2026-12-12,pengeluaran,jajan,cilok,5000
-2026-12-12,pemasukan,kiriman,uang dari orang tua,1200000
-2026-12-16,pengeluaran,listrik,uang token,12000
+2026-11-21,pemasukan,Makanan,Beli popcorn,10000.0
+2026-11-21,pengeluaran,Tugas,Print makalah,12000.0
+2026-11-22,pemasukan,Uang bulanan,kiriman orang tua,2000000.0
+2026-11-26,pengeluaran,Buku,Buku orkom kuliah,145000.0
+2026-11-26,pengeluaran,internet,kuota 17 GB,80000.0
+2026-11-29,pemasukan,Minuman,Nescafe Aren Latte,12000
+2026-12-01,pemasukan,Makanan,udang nasi sambal,25000
